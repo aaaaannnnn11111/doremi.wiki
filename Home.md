@@ -26,9 +26,9 @@
 ## Communications
  Face-to-face meetings
 ## Scrum Meeting 
-• 150917Link:http://pan.baidu.com/s/1kTGSNYJ
-• 150924Link:http://pan.baidu.com/s/1c00SaMO
-• 151008Link:http://pan.baidu.com/s/1jGwCfaQ
+150917Link:http://pan.baidu.com/s/1kTGSNYJ
+150924Link:http://pan.baidu.com/s/1c00SaMO
+151008Link:http://pan.baidu.com/s/1jGwCfaQ
 ## Requirements validation report
 • Link:http://pan.baidu.com/s/1dDdPxvV
 
