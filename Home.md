@@ -1,10 +1,9 @@
 # App name 
   DOREMI
 # Team 
-## Team members
+ Team members
         张菁 温通 徐安妮
-## emails and roles
-### 
+emails and roles 
     张菁：295868420@qq.com
     温通：120168879@qq.coom
     徐安妮：466783266@qq.com
