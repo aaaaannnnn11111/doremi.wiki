@@ -1,5 +1,4 @@
-## App name 
-  DOREMI
+## App name DOREMI
 ### Team 
 ### Team members
         张菁 温通 徐安妮
