@@ -1,13 +1,13 @@
 ## App name:DOREMI
-### Team members
-        张菁 温通 徐安妮
-### emails and roles 
-    张菁：295868420@qq.com
-    温通：120168879@qq.coom
-    徐安妮：466783266@qq.com
-    ProductOwner: 张菁
-    ScrumMaster：徐安妮
-    Team：张菁，徐安妮，温通
+### Team
+Team members:张菁 温通 徐安妮
+###  
+Emails and Roles: 张菁：295868420@qq.com
+                 温通：120168879@qq.coom
+                  徐安妮：466783266@qq.com
+                 ProductOwner: 张菁
+                  ScrumMaster：徐安
+                  Team：张菁，徐安妮，温通
 ## Short description of the app
 我们的APP为一款公益APP，
 主要实现用户对公益组织DOREMI的了解，
@@ -17,9 +17,8 @@
 ## Product Backlog
 [product backlog](http://pan.baidu.com/s/1dDflw2H)
 ## Scrums
-### Sprint1 Planning 
+###
 [sprint1](http://pan.baidu.com/s/1bnFhrqB)
-### Sprint2 Planning
 [sprint2](http://pan.baidu.com/s/1hqpU7zu)
 ## Communications
  Face-to-face meetings
