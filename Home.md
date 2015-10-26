@@ -19,16 +19,16 @@
 [product backlog](http://pan.baidu.com/s/1dDflw2H)
 ## Scrums
 ### Sprint1 Planning 
-• Link:http://pan.baidu.com/s/1bnFhrqB
+[sprint1](http://pan.baidu.com/s/1bnFhrqB)
 ### Sprint2 Planning
-• Link:http://pan.baidu.com/s/1hqpU7zu
+[sprint2](http://pan.baidu.com/s/1hqpU7zu)
 ## Communications
  Face-to-face meetings
 ## Scrum Meeting 
-150917Link:http://pan.baidu.com/s/1kTGSNYJ
-150924Link:http://pan.baidu.com/s/1c00SaMO
-151008Link:http://pan.baidu.com/s/1jGwCfaQ
-151018Link:http://pan.baidu.com/s/1pJL4QfD
+[150917](http://pan.baidu.com/s/1kTGSNYJ)
+[150924](http://pan.baidu.com/s/1c00SaMO)
+[151008](http://pan.baidu.com/s/1jGwCfaQ)
+[151018](http://pan.baidu.com/s/1pJL4QfD)
 ## Requirements validation report
-• Link:http://pan.baidu.com/s/1dDdPxvV
+[requirements validation report](http://pan.baidu.com/s/1dDdPxvV)
 
