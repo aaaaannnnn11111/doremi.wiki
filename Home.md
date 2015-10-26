@@ -9,6 +9,7 @@ Emails and Roles:
 * ProductOwner: 张菁
 * ScrumMaster：徐安妮
 * Team：张菁，徐安妮，温通
+
 ## Short description of the app
 我们的APP为一款公益APP，
 主要实现用户对公益组织DOREMI的了解，
@@ -21,6 +22,7 @@ Emails and Roles:
 ###
 * [sprint1](http://pan.baidu.com/s/1bnFhrqB)
 * [sprint2](http://pan.baidu.com/s/1hqpU7zu)
+
 ## Communications
  Face-to-face meetings
 ## Scrum Meeting 
@@ -28,6 +30,7 @@ Emails and Roles:
 * [150924](http://pan.baidu.com/s/1c00SaMO)
 * [151008](http://pan.baidu.com/s/1jGwCfaQ)
 * [151018](http://pan.baidu.com/s/1pJL4QfD)
+
 ## Requirements validation report
 [requirements validation report](http://pan.baidu.com/s/1dDdPxvV)
 
