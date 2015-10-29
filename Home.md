@@ -21,7 +21,7 @@ Emails and Roles:
 ## Product Backlog
 [product backlog](http://pan.baidu.com/s/1jGIXLJ4)
 ## Architecture &Design
-[architecture]()
+[architecture](http://pan.baidu.com/s/1kT5y4RH)
 ## Scrums
 ###
 * [sprint1](http://pan.baidu.com/s/1i3wFh1V)
