@@ -24,14 +24,16 @@ Emails and Roles:
 ###
 * [sprint1](http://pan.baidu.com/s/1bnFhrqB)
 * [sprint2](http://pan.baidu.com/s/1hqpU7zu)
+* [150924 Scrum meeting](http://pan.baidu.com/s/1c00SaMO)
+* [150917 Scrum meeting](http://pan.baidu.com/s/1kTGSNYJ)
+* [151008 Scrum meeting](http://pan.baidu.com/s/1jGwCfaQ)
+* [151018 Scrum meeting](http://pan.baidu.com/s/1pJL4QfD)
 
 ## Communications
  Face-to-face meetings
-## Scrum Meeting 
-* [150917](http://pan.baidu.com/s/1kTGSNYJ)
-* [150924](http://pan.baidu.com/s/1c00SaMO)
-* [151008](http://pan.baidu.com/s/1jGwCfaQ)
-* [151018](http://pan.baidu.com/s/1pJL4QfD)
+
+## Testing 
+[Testing](http://pan.baidu.com/s/1ntKT6xr)
 
 ## Requirements validation report
 [requirements validation report](http://pan.baidu.com/s/1dDdPxvV)
