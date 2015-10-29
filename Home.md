@@ -15,7 +15,7 @@ Emails and Roles:
 主要实现用户对公益组织DOREMI的了解，
 获取组织的公开资源，分享“音乐人人可享”的公益理念，达到推广公益的目的
 ## Idea Proposal
-[idea proposal](http://pan.baidu.com/s/1hq2LJlM)
+[idea proposal](http://pan.baidu.com/s/1bn7aI7d)
 ## Product Backlog
 [product backlog](http://pan.baidu.com/s/1dDflw2H)
 ## Scrums
