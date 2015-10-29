@@ -20,8 +20,7 @@ Emails and Roles:
 [idea proposal](http://pan.baidu.com/s/1bn7aI7d)
 ## Product Backlog
 [product backlog](http://pan.baidu.com/s/1jGIXLJ4)
-## Architecture &Design
-[architecture](http://pan.baidu.com/s/1kT5y4RH)
+
 ## Scrums
 ###
 * [sprint1](http://pan.baidu.com/s/1i3wFh1V)
@@ -35,7 +34,8 @@ Emails and Roles:
 
 ## Communications
  Face-to-face meetings
-
+## Architecture &Design
+[architecture](http://pan.baidu.com/s/1kT5y4RH)
 ## Testing 
 [Testing](http://pan.baidu.com/s/1ntKT6xr)
 
