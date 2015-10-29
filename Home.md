@@ -20,14 +20,18 @@ Emails and Roles:
 [idea proposal](http://pan.baidu.com/s/1bn7aI7d)
 ## Product Backlog
 [product backlog](http://pan.baidu.com/s/1dDflw2H)
+## Architecture &Design
+[architecture]()
 ## Scrums
 ###
 * [sprint1](http://pan.baidu.com/s/1bnFhrqB)
 * [sprint2](http://pan.baidu.com/s/1hqpU7zu)
+* [sprint3]()
 * [150924 Scrum meeting](http://pan.baidu.com/s/1c00SaMO)
 * [150917 Scrum meeting](http://pan.baidu.com/s/1kTGSNYJ)
 * [151008 Scrum meeting](http://pan.baidu.com/s/1jGwCfaQ)
-* [151018 Scrum meeting](http://pan.baidu.com/s/1pJL4QfD)
+* [151015 Scrum meeting](http://pan.baidu.com/s/1pJL4QfD)
+* [151022 Scrum meeting]()
 
 ## Communications
  Face-to-face meetings
@@ -37,4 +41,8 @@ Emails and Roles:
 
 ## Requirements validation report
 [requirements validation report](http://pan.baidu.com/s/1dDdPxvV)
+
+## Software development reflection
+[software development reflection]()
+ 
 
