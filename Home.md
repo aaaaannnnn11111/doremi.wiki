@@ -20,11 +20,6 @@ Emails and Roles:
 [idea proposal](http://pan.baidu.com/s/1c0CyB1Q)
 ## Product Backlog
 [product backlog](http://pan.baidu.com/s/1eQ8qNNO)
-## Requirements validation report
-[requirements validation report](http://pan.baidu.com/s/1eQe47Ge)
-## Software development reflection
-[software development reflection](http://pan.baidu.com/s/1gdm9Z1p)
- 
 ## Scrums
 ###
 * [sprint1](http://pan.baidu.com/s/1hquF4Fi)
@@ -38,6 +33,10 @@ Emails and Roles:
 
 ## Communications
  Face-to-face meetings
+## Requirements validation report
+[requirements validation report](http://pan.baidu.com/s/1eQe47Ge)
+## Software development reflection
+[software development reflection](http://pan.baidu.com/s/1gdm9Z1p)
 ## Architecture &Design
 [architecture](http://pan.baidu.com/s/1dDkCnDn)
 ## Testing 
