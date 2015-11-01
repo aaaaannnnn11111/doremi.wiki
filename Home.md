@@ -17,33 +17,31 @@ Emails and Roles:
 主要实现用户对公益组织DOREMI的了解，
 获取组织的公开资源，分享“音乐人人可享”的公益理念，达到推广公益的目的
 ## Idea Proposal
-[idea proposal](http://pan.baidu.com/s/1bn7aI7d)
+[idea proposal](http://pan.baidu.com/s/1c0CyB1Q)
 ## Product Backlog
-[product backlog](http://pan.baidu.com/s/1jGIXLJ4)
+[product backlog](http://pan.baidu.com/s/1eQ8qNNO)
 ## Requirements validation report
-[requirements validation report](http://pan.baidu.com/s/1dDdPxvV)
-
+[requirements validation report](http://pan.baidu.com/s/1eQe47Ge)
 ## Software development reflection
-[software development reflection](http://pan.baidu.com/s/1sjCDQqx)
+[software development reflection](http://pan.baidu.com/s/1gdm9Z1p)
  
-
 ## Scrums
 ###
-* [sprint1](http://pan.baidu.com/s/1i3wFh1V)
-* [sprint2](http://pan.baidu.com/s/1kT5y4RH)
-* [sprint3]()
-* [150917 Scrum meeting](http://pan.baidu.com/s/1kTGSNYJ) 
-* [150924 Scrum meeting](http://pan.baidu.com/s/1c00SaMO)
-* [151008 Scrum meeting](http://pan.baidu.com/s/1jGwCfaQ)
-* [151015 Scrum meeting](http://pan.baidu.com/s/1pJL4QfD)
-* [151022 Scrum meeting]()
+* [sprint1](http://pan.baidu.com/s/1hquF4Fi)
+* [sprint2](http://pan.baidu.com/s/1jGtV1l0)
+* [sprint3](http://pan.baidu.com/s/1o6xlgpW)
+* [150917 Scrum meeting](http://pan.baidu.com/s/1i3jilil) 
+* [150924 Scrum meeting](http://pan.baidu.com/s/17cUdw)
+* [151008 Scrum meeting](http://pan.baidu.com/s/1ntF4co5)
+* [151015 Scrum meeting](http://pan.baidu.com/s/1hqlSbeW)
+* [151022 Scrum meeting](http://pan.baidu.com/s/1dWNpG)
 
 ## Communications
  Face-to-face meetings
 ## Architecture &Design
-[architecture](http://pan.baidu.com/s/1kT5y4RH)
+[architecture](http://pan.baidu.com/s/1dDkCnDn)
 ## Testing 
-[Testing](http://pan.baidu.com/s/1ntKT6xr)
+[Testing](http://pan.baidu.com/s/1o67u3aE)
 
 
 
